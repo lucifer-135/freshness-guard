@@ -4,7 +4,7 @@ Freshness Guard is a plugin for the open-source [Bifrost](https://github.com/max
 
 It was built for the Global AI Hackathon. The primary problem statement is Bifrost 04, "Build the missing open-source gateway feature". It also covers Tavily problem statement 06, "Build a Stale-Answer Detector for AI Applications".
 
-Live demo and demo video: the links are added here when the project is submitted.
+Demo video: https://youtu.be/KPoPrzxohDk
 
 ![A chat answer with an outdated claim and its explanation](docs/images/chat.png)
 
